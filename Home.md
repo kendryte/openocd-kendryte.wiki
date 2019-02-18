@@ -1,8 +1,9 @@
 ### Quicklinks
  
 * Overview
-* Manual
-* download
+* [User's Guide](https://github.com/kendryte/openocd-kendryte/wiki/User's-Guide)
+* Configuration
+* Debugging with GDB
 * How to build
 
 
