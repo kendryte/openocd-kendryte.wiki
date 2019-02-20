@@ -27,6 +27,5 @@ halt
 
 >**Reference**
 
->[Config File Guidelines](http://openocd.org/doc/html/Config-File-Guidelines.html)
-
->[Debug Adapter Configuration](http://openocd.org/doc/html/Debug-Adapter-Configuration.html)
+[Config File Guidelines](http://openocd.org/doc/html/Config-File-Guidelines.html)</br>
+[Debug Adapter Configuration](http://openocd.org/doc/html/Debug-Adapter-Configuration.html)
