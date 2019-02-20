@@ -6,4 +6,6 @@
 * [Debugging with GDB](https://github.com/kendryte/openocd-kendryte/wiki/Debugging-with-GDB)
 * How to build
 
+This document mainly describes some things that are different from the official, for other information, please refer to the official documentation: [OpenOCD User’s Guide](http://openocd.org/doc/html/index.html)
+
 
