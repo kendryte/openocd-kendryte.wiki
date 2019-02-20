@@ -27,6 +27,10 @@ halt
 
 >**Reference**
 
+[OpenOCD Project Setup](http://openocd.org/doc/html/OpenOCD-Project-Setup.html#OpenOCD-Project-Setup)
+
 [Config File Guidelines](http://openocd.org/doc/html/Config-File-Guidelines.html)
+
+[Server Configuration](http://openocd.org/doc/html/Server-Configuration.html#Server-Configuration)
 
 [Debug Adapter Configuration](http://openocd.org/doc/html/Debug-Adapter-Configuration.html)
