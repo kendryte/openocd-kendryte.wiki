@@ -1,5 +1,4 @@
-Build on Linux
-===
+
 
 >**Note:** Take Debian/Ubuntu as an example
 
