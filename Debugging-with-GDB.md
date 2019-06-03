@@ -2,7 +2,7 @@
 
 If you have read the [previous section](https://github.com/kendryte/openocd-kendryte/wiki/User's-Guide) carefully, you should know how to start, let's take the debug core 0 as an example:
 ```
-openocd -f kendryte.cfg -m0
+openocd -f kendryte.cfg -m 0
 ```
 
 2. Connecting to GDB
